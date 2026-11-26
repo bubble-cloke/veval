@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Report — AI Business Suite",
+  title: "Report — veval",
 };
 
 export const instant = false;

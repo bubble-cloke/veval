@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Onboarding — AI Business Suite",
+  title: "Onboarding — veval",
 };
 
 import OnboardingClient from "./_client";

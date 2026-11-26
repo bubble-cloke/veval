@@ -5,6 +5,7 @@ import Link from "next/link";
 import { LogOut, LayoutDashboard, FileText, CreditCard, Settings, Shield, Users, ScrollText, X, ClipboardList, FileSignature, Mail } from "lucide-react";
 import { cn } from "@/components/ui/utils";
 import { api } from "@/lib/api-client";
+import { VevalLogo } from "@/components/brand/VevalLogo";
 
 const navigation = [
   { name: "Dashboard", href: "/dashboard", icon: LayoutDashboard },
@@ -54,12 +55,9 @@ export function Sidebar({
       <div className="border-b border-white/10 px-5 py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 font-display font-semibold text-white">
-              A
-            </div>
-            <span className="font-display text-base font-semibold tracking-tight text-white">
-              AI Business
-            </span>
+            <Link href="/dashboard" aria-label="veval home" className="flex items-center">
+              <VevalLogo className="h-9 w-auto text-white" />
+            </Link>
           </div>
           <button
             className="rounded-md p-1.5 text-slate-400 hover:bg-white/10 hover:text-white lg:hidden"

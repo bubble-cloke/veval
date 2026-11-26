@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Terms of Use — AI Business Suite",
-  description: "Terms and conditions for using AI Business Suite.",
+  title: "Terms of Use — veval",
+  description: "Terms and conditions for using veval.",
 };
 
 export default function TermsPage() {
@@ -13,7 +13,7 @@ export default function TermsPage() {
       <section className="space-y-4">
         <h2 className="text-xl font-semibold text-slate-900">Service agreement</h2>
         <p className="text-slate-600 leading-relaxed">
-          AI Business Suite provides AI-generated client reports through AWS Marketplace. You agree to use the service in compliance with AWS Marketplace terms and this agreement.
+          veval provides AI-generated client reports through AWS Marketplace. You agree to use the service in compliance with AWS Marketplace terms and this agreement.
         </p>
       </section>
       <section className="space-y-4">

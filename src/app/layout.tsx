@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Inter, Newsreader } from "next/font/google";
 import "./globals.css";
 
@@ -21,9 +21,13 @@ const newsreader = Newsreader({
 });
 
 export const metadata: Metadata = {
-  title: "AI Business Suite — Client Reports Billed Through AWS",
+  title: "veval — Client Reports Billed Through AWS",
   description:
     "Generate branded client reports in minutes. Buy only the services you need on your AWS bill.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#11736c",
 };
 
 export default function RootLayout({

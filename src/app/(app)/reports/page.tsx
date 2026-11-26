@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Reports — AI Business Suite",
+  title: "Reports — veval",
 };
 
 import ReportsClient from "./_client";

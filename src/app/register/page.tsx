@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 
 export const metadata = {
-  title: "Register — AI Business Suite",
+  title: "Register — veval",
   description: "Complete your AWS Marketplace subscription registration.",
 };
 

@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Settings — AI Business Suite",
+  title: "Settings — veval",
 };
 
 import SettingsClient from "./_client";

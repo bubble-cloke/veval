@@ -73,5 +73,5 @@ export const TEMPLATES_CONFIG = {
   },
 } as const;
 
-export const APP_NAME = "AI Business Suite";
+export const APP_NAME = "veval";
 export const APP_DESCRIPTION = "Client-ready reports in minutes, billed through your AWS account";

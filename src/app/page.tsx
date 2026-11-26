@@ -1,41 +1,18 @@
+import { VevalLogo } from "@/components/brand/VevalLogo";
+
 export const metadata = {
-  title: "AI Business Suite — Client Reports Billed Through AWS",
+  title: "veval — Client Reports Billed Through AWS",
   description:
     "Generate branded client reports in minutes. Buy only the services you need on your AWS bill.",
 };
-
-function Mark({ className }: { className?: string }) {
-  return (
-    <div
-      className={`flex items-center justify-center rounded-lg bg-brand-600 ${className}`}
-    >
-      <svg viewBox="0 0 16 16" className="h-4 w-4" fill="none" aria-hidden="true">
-        <rect x="3" y="2.5" width="10" height="2" rx="1" fill="#fff" />
-        <rect x="3" y="7" width="7" height="2" rx="1" fill="#fff" opacity=".8" />
-        <rect x="3" y="11.5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
-      </svg>
-    </div>
-  );
-}
-
-function Logo() {
-  return (
-    <div className="flex items-center gap-2.5">
-      <Mark className="h-8 w-8" />
-      <span className="font-display text-lg font-semibold tracking-tight">
-        AI Business Suite
-      </span>
-    </div>
-  );
-}
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-white text-slate-900">
       <nav className="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
-          <a href="/" aria-label="AI Business Suite home">
-            <Logo />
+          <a href="/" aria-label="veval home">
+            <VevalLogo className="h-9 w-auto text-ink" />
           </a>
           <div className="flex items-center gap-2 sm:gap-6">
             <div className="hidden items-center gap-6 text-sm text-slate-600 md:flex">
@@ -76,7 +53,7 @@ export default function Home() {
               On your AWS bill.
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-600">
-              AI Business Suite drafts branded project reports from your notes.
+              veval drafts branded project reports from your notes.
               Edit them section by section and export as PDF or Word — and pay
               through the AWS account you already have.
             </p>
@@ -172,7 +149,7 @@ export default function Home() {
               </div>
 
               <div className="mt-7 flex items-baseline justify-between border-t border-slate-200 pt-4 text-[13px] text-slate-500">
-                <p>Drafted by AI Business Suite</p>
+                <p>Drafted by veval</p>
                 <p>Exports as PDF, DOCX</p>
               </div>
             </div>
@@ -352,7 +329,7 @@ export default function Home() {
             <div className="divide-y divide-slate-200 rounded-xl border border-slate-200 bg-white">
               {[
                 {
-                  q: "Do I pay AI Business Suite directly?",
+                  q: "Do I pay veval directly?",
                   a: "No. Subscriptions and metered usage appear on your AWS bill. Refunds within 48 hours of purchase are handled by AWS Support.",
                 },
                 {
@@ -414,12 +391,7 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="grid gap-10 md:grid-cols-[1.6fr_1fr_1fr_1fr]">
             <div>
-              <div className="flex items-center gap-2.5">
-                <Mark className="h-8 w-8" />
-                <span className="font-display text-lg font-semibold tracking-tight text-white">
-                  AI Business Suite
-                </span>
-              </div>
+              <VevalLogo className="h-9 w-auto text-white" />
               <p className="mt-4 max-w-xs leading-relaxed">
                 Client-ready reports and documents, billed through your AWS
                 account.
@@ -495,7 +467,7 @@ export default function Home() {
             </div>
           </div>
           <div className="mt-12 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 sm:flex-row">
-            <p>© 2026 AI Business Suite. All rights reserved.</p>
+            <p>© 2026 veval. All rights reserved.</p>
             <p>Refunds within 48 hours are handled by AWS Support.</p>
           </div>
         </div>

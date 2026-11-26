@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Proposal Writer — AI Business Suite",
+  title: "Proposal Writer — veval",
 };
 
 import ProposalClient from "./_client";

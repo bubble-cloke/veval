@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Email Agent — AI Business Suite",
+  title: "Email Agent — veval",
 };
 
 import EmailClient from "./_client";

@@ -7,7 +7,7 @@ import { Upload, Palette, FileText, CheckCircle2, ArrowRight } from "lucide-reac
 import Link from "next/link";
 
 export const metadata = {
-  title: "Onboarding — AI Business Suite",
+  title: "Onboarding — veval",
 };
 
 export default function OnboardingPage() {

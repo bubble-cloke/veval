@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "SOP Generator — AI Business Suite",
+  title: "SOP Generator — veval",
 };
 
 import SopClient from "./_client";

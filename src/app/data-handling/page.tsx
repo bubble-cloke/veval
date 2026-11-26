@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Data Handling — AI Business Suite",
+  title: "Data Handling — veval",
   description: "How we handle and disclose data, including OpenRouter usage.",
 };
 

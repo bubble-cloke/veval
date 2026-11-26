@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Privacy Policy — AI Business Suite",
-  description: "How AI Business Suite handles your data.",
+  title: "Privacy Policy — veval",
+  description: "How veval handles your data.",
 };
 
 export default function PrivacyPage() {

@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Sign in — AI Business Suite",
-  description: "Sign in to your AI Business Suite account.",
+  title: "Sign in — veval",
+  description: "Sign in to your veval account.",
 };
 
 import LoginClient from "./_client";

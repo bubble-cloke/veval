@@ -45,7 +45,7 @@ const TEMPLATES: Template[] = [
 ];
 
 export const metadata = {
-  title: "Generate Report — AI Business Suite",
+  title: "Generate Report — veval",
 };
 
 export default function NewReportPage() {

@@ -25,7 +25,7 @@ function titleFromPath(pathname: string): string {
     }
     return "Report";
   }
-  return "AI Business";
+  return "veval";
 }
 
 export function Topbar({ user, org, onMenuClick }: { user: any; org: any; onMenuClick: () => void }) {

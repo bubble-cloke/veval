@@ -8,7 +8,7 @@ import { Progress, ProgressIndicator } from "@/components/ui/progress";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Billing — AI Business Suite",
+  title: "Billing — veval",
 };
 
 export default function BillingPage() {

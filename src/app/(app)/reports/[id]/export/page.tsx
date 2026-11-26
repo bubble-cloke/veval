@@ -1,7 +1,7 @@
 export const instant = false;
 
 export const metadata = {
-  title: "Export report — AI Business Suite",
+  title: "Export report — veval",
 };
 
 import { Suspense } from "react";
