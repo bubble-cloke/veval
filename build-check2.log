@@ -1,0 +1,57 @@
+
+> frontend@0.1.0 build
+> next build
+
+▲ Next.js 16.4.4 (Turbopack)
+✓ Running next.config.ts took 31ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead.
+
+  To migrate automatically, run:
+  npx @next/codemod@canary middleware-to-proxy .
+
+  Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+✓ Compiled successfully in 761ms
+  Running TypeScript ...
+  Finished TypeScript in 2.1s ...
+  Collecting page data using 19 workers ...
+  Generating static pages using 19 workers (0/21) ...
+  Generating static pages using 19 workers (5/21) 
+  Generating static pages using 19 workers (10/21) 
+  Generating static pages using 19 workers (15/21) 
+✓ Generating static pages using 19 workers (21/21) in 920ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/marketplace/register
+├ ○ /billing
+├ ○ /customers
+├ ○ /dashboard
+├ ○ /data-handling
+├ ○ /events
+├ ○ /login
+├ ○ /onboarding
+├ ○ /privacy
+├ ○ /register
+├ ○ /reports
+├   /reports/[id]
+│ └ ◐ /reports/[id]
+├   /reports/[id]/export
+│ └ ◐ /reports/[id]/export
+├ ○ /reports/new
+├ ○ /settings
+├ ○ /terms
+└ ○ /usage
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)             prerendered as static content
+◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
+ƒ  (Dynamic)            server-rendered on demand
+
