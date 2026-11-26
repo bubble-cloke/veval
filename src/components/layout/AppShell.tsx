@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { Suspense, useState } from "react";
 import { Sidebar } from "@/components/layout/Sidebar";
 import { Topbar } from "@/components/layout/Topbar";
 
@@ -22,9 +22,13 @@ export function AppShell({ children, user, org }: AppShellProps) {
           aria-hidden="true"
         />
       )}
-      <Sidebar user={user} org={org} open={sidebarOpen} onClose={() => setSidebarOpen(false)} />
+      <Suspense fallback={null}>
+        <Sidebar user={user} org={org} open={sidebarOpen} onClose={() => setSidebarOpen(false)} />
+      </Suspense>
       <div className="flex min-w-0 flex-1 flex-col">
-        <Topbar user={user} org={org} onMenuClick={() => setSidebarOpen(true)} />
+        <Suspense fallback={null}>
+          <Topbar user={user} org={org} onMenuClick={() => setSidebarOpen(true)} />
+        </Suspense>
         <main className="flex-1 overflow-y-auto p-6 lg:p-8">
           <div className="mx-auto max-w-6xl">{children}</div>
         </main>

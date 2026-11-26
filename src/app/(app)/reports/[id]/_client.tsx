@@ -1,7 +1,5 @@
 "use client";
 
-export const dynamic = "force-dynamic";
-
 import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { api } from "@/lib/api-client";
@@ -40,6 +38,11 @@ export default function ReportDetailPage() {
   const [report, setReport] = useState<ReportDetail | null>(null);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState<Set<string>>(new Set());
+
+  const parseMarkdown = (content: string | null) => {
+    if (typeof window === "undefined") return "";
+    return marked.parse(content || "");
+  };
 
   useEffect(() => {
     let mounted = true;
@@ -170,11 +173,11 @@ type BadgeVariant = "default" | "secondary" | "destructive" | "outline" | "brand
                 </div>
               </CardHeader>
               <CardContent>
-                  <div className="prose prose-sm max-w-none" dangerouslySetInnerHTML={{ __html: section.body ? marked.parse(section.body) : '<p class="text-slate-400 italic">No content yet.</p>' }} />
+                  <div className="prose prose-sm max-w-none" dangerouslySetInnerHTML={{ __html: section.body ? parseMarkdown(section.body) : '<p class="text-slate-400 italic">No content yet.</p>' }} />
                 {section.ai_body && section.body !== section.ai_body && (
                   <div className="mt-4 pt-4 border-t border-slate-200">
                     <p className="text-xs text-slate-500 mb-2">AI draft:</p>
-                  <div className="bg-slate-50 rounded p-3 border border-slate-100 text-xs text-slate-600" dangerouslySetInnerHTML={{ __html: section.ai_body ? marked.parse(section.ai_body) : '' }} />
+                  <div className="bg-slate-50 rounded p-3 border border-slate-100 text-xs text-slate-600" dangerouslySetInnerHTML={{ __html: section.ai_body ? parseMarkdown(section.ai_body) : '' }} />
                   </div>
                 )}
                 {section.model_used && (
