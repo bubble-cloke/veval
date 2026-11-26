@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api-client";
+import { env } from "@/config/env";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Progress, ProgressIndicator } from "@/components/ui/progress";
@@ -158,7 +159,7 @@ export default function BillingPage() {
             through AWS Marketplace.
           </p>
           <a
-            href="https://aws.amazon.com/marketplace"
+            href={env.marketplaceUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 bg-white text-slate-900 border border-slate-200 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 transition-colors"
@@ -171,8 +172,8 @@ export default function BillingPage() {
       <div className="border-t border-slate-200 pt-6">
         <p className="text-sm text-slate-500">
           Need help? Contact support at{" "}
-          <a href="mailto:support@aibusinesssuite.example" className="text-brand-600 hover:text-brand-700">
-            support@aibusinesssuite.example
+          <a href={`mailto:${env.supportEmail}`} className="text-brand-600 hover:text-brand-700">
+            {env.supportEmail}
           </a>
         </p>
         <p className="text-sm text-slate-500 mt-1">

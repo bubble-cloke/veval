@@ -7,6 +7,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { registerSchema } from "@/lib/zod-schemas";
 import { api } from "@/lib/api-client";
+import { env } from "@/config/env";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -85,7 +86,7 @@ export default function RegisterClient() {
             </p>
             <div className="flex flex-col gap-3">
               <a
-                href="https://aws.amazon.com/marketplace"
+                href={env.marketplaceUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 bg-brand-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-brand-700 transition-colors"
@@ -98,7 +99,7 @@ export default function RegisterClient() {
             </div>
             <div className="mt-6 pt-6 border-t border-slate-200">
               <p className="text-sm text-slate-500">
-                Need help? Contact support at support@aibusinesssuite.example
+                Need help? Contact support at {env.supportEmail}
               </p>
             </div>
           </CardContent>
@@ -125,7 +126,7 @@ export default function RegisterClient() {
               <CardTitle>Register your organization</CardTitle>
               <CardDescription>
                 You need an active AWS Marketplace subscription to register.{" "}
-                <a href="https://aws.amazon.com/marketplace" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:text-brand-700 font-medium">
+                <a href={env.marketplaceUrl} target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:text-brand-700 font-medium">
                   Subscribe on AWS Marketplace
                 </a>
                 to get started.
@@ -201,7 +202,7 @@ export default function RegisterClient() {
                 </a>
               </p>
               <p className="text-sm text-slate-500">
-                Need help? Contact support at support@aibusinesssuite.example
+                Need help? Contact support at {env.supportEmail}
               </p>
             </div>
           </form>

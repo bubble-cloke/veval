@@ -2,7 +2,7 @@
 
 import { useEffect, useCallback, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
-import { api } from "@/lib/api-client";
+import { api, API_BASE_URL } from "@/lib/api-client";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -73,7 +73,7 @@ export default function ReportExportClient() {
       const res = await api.get<{ url: string }>(
         `/v1/reports/${reportId}/exports/${exp._id}/url`,
       );
-      window.open('http://localhost:8080' + res.url, "_blank");
+      window.open(`${API_BASE_URL}${res.url}`, "_blank");
     } catch (err: any) {
       setError(err?.message || "Failed to get download link");
     }

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api-client";
+import { env } from "@/config/env";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -253,7 +254,7 @@ export default function DashboardPage() {
               </div>
               {svc.state !== "active" && (
                 <Link
-                  href="https://aws.amazon.com/marketplace"
+                  href={env.marketplaceUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-4 inline-flex items-center justify-center gap-1 text-brand-600 text-sm font-medium hover:underline"

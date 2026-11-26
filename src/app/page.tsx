@@ -1,4 +1,5 @@
 import { VevalLogo } from "@/components/brand/VevalLogo";
+import { env } from "@/config/env";
 
 export const metadata = {
   title: "veval — Client Reports Billed Through AWS",
@@ -33,7 +34,7 @@ export default function Home() {
               Sign in
             </a>
             <a
-              href="https://aws.amazon.com/marketplace"
+              href={env.marketplaceUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="hidden rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-700 sm:inline-block"
@@ -59,7 +60,7 @@ export default function Home() {
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
-                href="https://aws.amazon.com/marketplace"
+                href={env.marketplaceUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-lg bg-brand-600 px-6 py-3 text-sm font-semibold text-white hover:bg-brand-700"
@@ -370,7 +371,7 @@ export default function Home() {
           </p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <a
-              href="https://aws.amazon.com/marketplace"
+              href={env.marketplaceUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-lg bg-white px-6 py-3 text-sm font-semibold text-ink hover:bg-slate-200"
@@ -442,15 +443,15 @@ export default function Home() {
               <ul className="mt-4 space-y-2.5">
                 <li>
                   <a
-                    href="mailto:support@aibusinesssuite.example"
+                    href={`mailto:${env.supportEmail}`}
                     className="hover:text-white"
                   >
-                    support@aibusinesssuite.example
+                    {env.supportEmail}
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://aws.amazon.com/marketplace"
+                    href={env.marketplaceUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="hover:text-white"

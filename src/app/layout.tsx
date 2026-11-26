@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Inter, Newsreader } from "next/font/google";
+import { env } from "@/config/env";
 import "./globals.css";
 
 const inter = Inter({
@@ -21,6 +22,7 @@ const newsreader = Newsreader({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(env.appUrl),
   title: "veval — Client Reports Billed Through AWS",
   description:
     "Generate branded client reports in minutes. Buy only the services you need on your AWS bill.",
