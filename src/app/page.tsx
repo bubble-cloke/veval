@@ -238,25 +238,25 @@ export default function Home() {
             ].map((service) => (
               <div
                 key={service.name}
-                className="grid gap-4 border-t border-slate-200 bg-slate-50/60 p-6 sm:grid-cols-[1.6fr_1fr] sm:items-start sm:gap-6"
+                className="grid gap-4 border-t border-slate-200 p-6 sm:grid-cols-[1.6fr_1fr] sm:items-start sm:gap-6"
               >
                 <div>
-                  <h3 className="font-display text-lg font-semibold text-slate-400">
+                  <h3 className="font-display text-lg font-semibold">
                     {service.name}
                   </h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-slate-500">
+                  <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
                     {service.description}
                   </p>
                 </div>
                 <div className="sm:text-right">
-                  <p className="text-xl font-semibold text-slate-400">
+                  <p className="text-xl font-semibold">
                     {service.price}{" "}
-                    <span className="text-sm font-normal text-slate-400">{service.unit}</span>
+                    <span className="text-sm font-normal text-slate-500">{service.unit}</span>
                   </p>
-                  <p className="mt-1 text-sm text-slate-500">When it ships</p>
+                  <p className="mt-1 text-sm text-slate-600">30 reports included monthly</p>
                   <p className="mt-2 flex items-center gap-2 sm:justify-end">
-                    <span className="h-2 w-2 rounded-full bg-slate-300" />
-                    <span className="text-sm text-slate-500">Coming soon</span>
+                    <span className="h-2 w-2 rounded-full bg-emerald-500" />
+                    <span className="text-sm text-slate-600">Available now</span>
                   </p>
                 </div>
               </div>
