@@ -184,6 +184,7 @@ export default function Home() {
                   $299 <span className="text-sm font-normal text-slate-500">/ unit · month</span>
                 </p>
                 <p className="mt-1 text-sm text-slate-600">30 reports included monthly</p>
+                <p className="mt-0.5 text-sm text-slate-500">1-year: $2,990 / unit · year</p>
                 <p className="mt-2 flex items-center gap-2 sm:justify-end">
                   <span className="h-2 w-2 rounded-full bg-emerald-500" />
                   <span className="text-sm text-slate-600">Available now</span>
@@ -219,6 +220,7 @@ export default function Home() {
                 description:
                   "Turn meeting notes and recordings into SOPs and training documents.",
                 price: "$199",
+                annual: "$1,990",
                 unit: "/ unit · month",
               },
               {
@@ -226,6 +228,7 @@ export default function Home() {
                 description:
                   "Draft proposals and RFP responses from your existing knowledge base.",
                 price: "$399",
+                annual: "$3,990",
                 unit: "/ unit · month",
               },
               {
@@ -233,6 +236,7 @@ export default function Home() {
                 description:
                   "Draft client follow-ups, status notes and invoice chase emails.",
                 price: "$149",
+                annual: "$1,490",
                 unit: "/ unit · month",
               },
             ].map((service) => (
@@ -254,6 +258,7 @@ export default function Home() {
                     <span className="text-sm font-normal text-slate-500">{service.unit}</span>
                   </p>
                   <p className="mt-1 text-sm text-slate-600">30 reports included monthly</p>
+                  <p className="mt-0.5 text-sm text-slate-500">1-year: {service.annual} / unit · year</p>
                   <p className="mt-2 flex items-center gap-2 sm:justify-end">
                     <span className="h-2 w-2 rounded-full bg-emerald-500" />
                     <span className="text-sm text-slate-600">Available now</span>
